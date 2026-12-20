@@ -52,6 +52,10 @@ K-Means clustering with **K=3** is selected as the optimal solution, achieving a
 | `imports` | Imports (% of GDP) |
 | `inflation` | Annual GDP growth rate (%) |
 
+## License
+
+The code is released under the [MIT License](LICENSE). The dataset is not covered by this license: see its source on Kaggle for its terms.
+
 ---
 
 *This notebook is part of the Coursera IBM Machine Learning Professional Certificate program.*
